@@ -1,0 +1,14 @@
+msfadmin
+password
+123456
+root
+admin
+toor
+service
+postgres
+user
+password123
+qwerty
+12345
+letmein
+abc123
